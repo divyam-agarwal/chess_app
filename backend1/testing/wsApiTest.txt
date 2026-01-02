@@ -1,0 +1,21 @@
+{
+    "type":"init_game"
+}
+
+{
+    "type": "move",
+    "move":
+    {
+        "from":"a7",
+        "to":"a6"
+    }
+}
+
+{
+    "type": "move",
+    "move":
+    {
+        "from":"a2",
+        "to":"a3"
+    }
+}

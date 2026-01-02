@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Chess.js CDN</title>
+</head>
+<body>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/chess.js/0.13.4/chess.min.js" referrerpolicy="no-referrer"></script>
+  <script defer>
+    // Chess is available globally
+    const game = new Chess();
+
+    console.log(game.fen());        // current board position
+    console.log(game.moves());      // legal moves
+
+    game.move("e4");
+    console.log(game.fen());
+  </script>
+
+</body>
+</html>
